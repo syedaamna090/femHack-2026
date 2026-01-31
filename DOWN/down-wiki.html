@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dating Advice - DOWN Dating App</title>
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+    <!-- FontAwesome for Icons (Optional, using SVGs for now to match style if needed, but CDN is good for standard icons) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header class="header py-3 position-absolute w-100" style="top: 0; z-index: 100;">
+        <nav class="navbar navbar-expand-lg">
+            <div class="container d-flex justify-content-between align-items-center">
+                <a href="index.html"> <img src="./images/DOWN.png" alt="DOWN Logo"></a>
+                <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+                    <ul class="navbar-nav align-items-center gap-4">
+                        <li class="nav-item"><a class="nav-link text-light" href="index.html">Home</a></li>
+                        <li class="nav-item"><a class="nav-link text-light" href="faq.html">FAQ</a></li>
+                        <li class="nav-item"><a class="nav-link text-light active fw-bold"
+                                href="#">Dating Advice</a></li>
+                        <li class="nav-item"><a class="nav-link text-light" href="down-wiki.html">Down Wiki</a></li>
+                        <li class="nav-item"><a class="nav-link text-light" href="#">Careers</a></li>
+                        <li class="nav-item"><a class="nav-link text-light" href="#">Contact Us</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main class="pt-5">
+
+        <!-- Mission & Vision Section -->
+        <section class="mission-vision py-5 mt-5">
+            <div class="container text-center">
+                <h2 class="section-title fw-bold mb-5">Why You Need to Get <span class="text-gradient">DOWN</span></h2>
+                <div class="row g-4 justify-content-center">
+                    <!-- Mission Card -->
+                    <div class="col-md-6 col-lg-5">
+                        <div class="mission-card p-5 h-100 rounded-5">
+                            <div class="icon-wrapper mb-4">
+                                <!-- Binoculars Icon SVG -->
+                                <svg width="80" height="80" viewBox="0 0 24 24" fill="none" class="text-gradient-icon">
+                                    <path
+                                        d="M11 15C11 17.7614 8.76142 20 6 20C3.23858 20 1 17.7614 1 15C1 12.2386 3.23858 10 6 10C8.76142 10 11 12.2386 11 15Z"
+                                        stroke="url(#gradient-mission)" stroke-width="2" />
+                                    <path
+                                        d="M23 15C23 17.7614 20.7614 20 18 20C15.2386 20 13 17.7614 13 15C13 12.2386 15.2386 10 18 10C20.7614 10 23 12.2386 23 15Z"
+                                        stroke="url(#gradient-mission)" stroke-width="2" />
+                                    <path d="M6 10V4H8V10" stroke="url(#gradient-mission)" stroke-width="2"
+                                        stroke-linecap="round" />
+                                    <path d="M18 10V4H16V10" stroke="url(#gradient-mission)" stroke-width="2"
+                                        stroke-linecap="round" />
+                                    <path d="M8 6H16" stroke="url(#gradient-mission)" stroke-width="2"
+                                        stroke-linecap="round" />
+                                    <defs>
+                                        <linearGradient id="gradient-mission" x1="0" y1="0" x2="24" y2="24"
+                                            gradientUnits="userSpaceOnUse">
+                                            <stop stop-color="#ff00cc" />
+                                            <stop offset="1" stop-color="#9900ff" />
+                                        </linearGradient>
+                                    </defs>
+                                </svg>
+                            </div>
+                            <h3 class="fw-bold mb-3">Down's Mission</h3>
+                            <p class="text-white-50">To create a more progressive and healthy society where you can be
+                                yourself and pursue what you desire, through refreshingly honest & delightful
+                                experiences</p>
+                        </div>
+                    </div>
+                    <!-- Vision Card -->
+                    <div class="col-md-6 col-lg-5">
+                        <div class="mission-card p-5 h-100 rounded-5">
+                            <div class="icon-wrapper mb-4">
+                                <!-- Rocket Icon SVG -->
+                                <svg width="80" height="80" viewBox="0 0 24 24" fill="none" class="text-gradient-icon">
+                                    <path
+                                        d="M4.5 16.5C5 16.5 6 16.5 7.5 18C9 19.5 9.5 20.5 9.5 21C9.5 21.5 8.5 22.5 8.5 22.5C13.5 22.5 17 19.5 19 16C21.5 12 21.5 5 21.5 5C21.5 5 14.5 5 10.5 7.5C7 9.5 4 13 4 18C4 18 5 17 5.5 16.5"
+                                        stroke="url(#gradient-vision)" stroke-width="2" stroke-linecap="round"
+                                        stroke-linejoin="round" />
+                                    <path
+                                        d="M15 9C15.5523 9 16 8.55228 16 8C16 7.44772 15.5523 7 15 7C14.4477 7 14 7.44772 14 8C14 8.55228 14.4477 9 15 9Z"
+                                        fill="url(#gradient-vision)" />
+                                    <defs>
+                                        <linearGradient id="gradient-vision" x1="0" y1="0" x2="24" y2="24"
+                                            gradientUnits="userSpaceOnUse">
+                                            <stop stop-color="#ff00cc" />
+                                            <stop offset="1" stop-color="#9900ff" />
+                                        </linearGradient>
+                                    </defs>
+                                </svg>
+                            </div>
+                            <h3 class="fw-bold mb-3">Down's Vision</h3>
+                            <p class="text-white-50">Create more honest and exciting connections for app users in the US
+                                & beyond, with a progressive spirit and delightful experiences.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section class="about-down py-5">
+            <div class="container text-center">
+                <h2 class="section-title fw-bold mb-5">What <span class="text-gradient">DOWN</span> is All About</h2>
+                <div class="row g-4">
+                    <!-- Private -->
+                    <div class="col-md-6 col-lg-3">
+                        <div class="about-card p-4 rounded-4 h-100 text-start bg-pink-gradient">
+                            <div class="icon mb-3 fs-2"><i class="fas fa-lock text-white"></i></div>
+                            <h4 class="fw-bold mb-2">Private</h4>
+                            <p class="small text-white opacity-75">Your safety is important to us. We make sure your
+                                DOWN App experience is secure and honest.</p>
+                        </div>
+                    </div>
+                    <!-- Authentic -->
+                    <div class="col-md-6 col-lg-3">
+                        <div class="about-card p-4 rounded-4 h-100 text-start bg-pink-gradient">
+                            <div class="icon mb-3 fs-2"><i class="fas fa-venus-mars text-white"></i></div>
+                            <h4 class="fw-bold mb-2">Authentic</h4>
+                            <p class="small text-white opacity-75">We have an open mind; sexuality is a healthy,
+                                natural, and crucial aspect in relationships.</p>
+                        </div>
+                    </div>
+                    <!-- Transparent -->
+                    <div class="col-md-6 col-lg-3">
+                        <div class="about-card p-4 rounded-4 h-100 text-start bg-pink-gradient">
+                            <div class="icon mb-3 fs-2"><i class="fas fa-heart text-white"></i></div>
+                            <h4 class="fw-bold mb-2">Transparent</h4>
+                            <p class="small text-white opacity-75">We encourage users to be honest to form a real,
+                                trustworthy, and transparent connection.</p>
+                        </div>
+                    </div>
+                    <!-- Global -->
+                    <div class="col-md-6 col-lg-3">
+                        <div class="about-card p-4 rounded-4 h-100 text-start bg-purple-gradient">
+                            <div class="icon mb-3 fs-2"><i class="fas fa-globe text-white"></i></div>
+                            <h4 class="fw-bold mb-2">Global</h4>
+                            <p class="small text-white opacity-75">Get to know singles from all over the world!</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Press Section -->
+        <section class="press py-5">
+            <div class="container text-center">
+                <div class="position-relative d-inline-block mb-5">
+                    <h2 class="section-title fw-bold position-relative z-2">Press</h2>
+                    <!-- Glow effect behind text can be added via CSS -->
+                </div>
+
+                <div class="press-logos-container bg-dark-card p-4 rounded-5">
+                    <div class="row row-cols-2 row-cols-md-4 align-items-center g-4 opacity-75 justify-content-center">
+                        <!-- Using text placeholders styled as logos for now as per image -->
+                        <div class="col h4 fw-bold mb-0">Mashable</div>
+                        <div class="col h4 fw-bold mb-0">BuzzFeed</div>
+                        <div class="col h4 fw-bold mb-0">FAST COMPANY</div>
+                        <div class="col h4 fw-bold mb-0">VERSUS</div>
+                        <div class="col h4 fw-bold mb-0">PANDO</div>
+                        <div class="col h4 fw-bold mb-0">TechCrunch</div>
+                        <div class="col h4 fw-bold mb-0">DatingNews</div>
+                        <div class="col h4 fw-bold mb-0">datingXP</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Form Section -->
+        <section class="contact-form-section py-5 mb-5">
+            <div class="container">
+                <div class="contact-card bg-dark-card p-5 rounded-5">
+                    <div class="row g-5">
+                        <div class="col-lg-5">
+                            <h2 class="section-title fw-bold mb-4 text-gradient">Contact Us</h2>
+                            <p class="text-white-50 mb-5">If you have any issues or questions, please let us know from
+                                the form or by email. We'd love to help! <br> <a href="mailto:contact@downapp.com"
+                                    class="text-gradient text-decoration-none">contact@downapp.com</a></p>
+
+                            <!-- Phone Mockups Presentation -->
+                            <div class="phones-display position-relative mt-5">
+                                <!-- Ideally 2 phone images here, using placeholder/existing image for now -->
+                                <img src="./images/iPhone 12 Pro.png" alt="App Preview" class="img-fluid"
+                                    style="max-width: 300px; transform: rotate(-15deg);">
+                            </div>
+                        </div>
+                        <div class="col-lg-7">
+                            <form>
+                                <div class="mb-4">
+                                    <label for="name" class="form-label fw-bold">Name</label>
+                                    <input type="text"
+                                        class="form-control form-control-lg bg-transparent text-white border-secondary"
+                                        id="name">
+                                </div>
+                                <div class="mb-4">
+                                    <label for="email" class="form-label fw-bold">Email</label>
+                                    <input type="email"
+                                        class="form-control form-control-lg bg-transparent text-white border-secondary"
+                                        id="email">
+                                </div>
+                                <div class="mb-4">
+                                    <label for="message" class="form-label fw-bold">Message</label>
+                                    <textarea
+                                        class="form-control form-control-lg bg-transparent text-white border-secondary"
+                                        id="message" rows="5"></textarea>
+                                </div>
+
+                                <!-- Fake ReCaptcha -->
+                                <div class="mb-4 d-inline-block bg-white text-dark p-2 rounded d-flex align-items-center gap-3 border"
+                                    style="width: 250px;">
+                                    <div class="form-check m-2">
+                                        <input class="form-check-input" type="checkbox" value="" id="recaptcha">
+                                        <label class="form-check-label small" for="recaptcha">
+                                            I'm not a robot
+                                        </label>
+                                    </div>
+                                    <div class="ms-auto text-center" style="font-size: 8px; line-height: 1;">
+                                        <img src="https://www.gstatic.com/recaptcha/api2/logo_48.png" width="24"
+                                            alt="Recaptcha Logo"><br>
+                                        reCAPTCHA<br>
+                                        Privacy - Terms
+                                    </div>
+                                </div>
+
+                                <div>
+                                    <button type="submit" class="btn btn-primary rounded-pill px-5 py-2 fw-bold"
+                                        style="background: var(--pink); border: none;">SUBMIT</button>
+                                </div>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer py-5 border-top border-secondary border-opacity-25">
+        <div class="container">
+            <div class="row gy-4">
+                <div class="col-lg-6 text-center text-lg-start">
+                    <div class="footer-logo fs-3 fw-bold mb-3">DOWN</div>
+                    <p class="small text-white-50 mb-4">The honest dating app that puts YOU in control!<br>We encourage
+                        users to be honest to form a real,<br>trustworthy, and transparent connection.</p>
+                    <p class="small text-white-50 mb-0">&copy; 2022 Down. All Rights Reserved</p>
+                </div>
+                <div class="col-lg-6 text-center text-lg-end">
+                    <div class="footer-nav mb-4">
+                        <a href="index.html" class="text-white text-decoration-none small mx-2">Home</a>
+                        <a href="faq.html" class="text-white text-decoration-none small mx-2">FAQ</a>
+                        <a href="dating-advice.html" class="text-white text-decoration-none small mx-2">Dating
+                            Advice</a>
+                        <a href="#" class="text-white text-decoration-none small mx-2">DOWN Wiki</a>
+                        <a href="#" class="text-white text-decoration-none small mx-2">Careers</a>
+                        <a href="#" class="text-white text-decoration-none small mx-2">Contact Us</a>
+                    </div>
+                    <div class="social-links d-flex justify-content-center justify-content-lg-end gap-3 mb-4">
+                        <i class="fab fa-facebook-f text-white"></i>
+                        <i class="fab fa-instagram text-white"></i>
+                        <i class="fab fa-twitter text-white"></i>
+                        <i class="fab fa-medium-m text-white"></i>
+                        <i class="fab fa-linkedin-in text-white"></i>
+                    </div>
+                    <div class="footer-legal small text-white-50">
+                        <a href="#" class="text-reset text-decoration-none mx-2">Privacy & Policy</a>
+                        <a href="#" class="text-reset text-decoration-none mx-2">Terms</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>

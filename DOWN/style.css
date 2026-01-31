@@ -1,0 +1,493 @@
+:root {
+    --bg-dark: #050505;
+    --bg-card: #121212;
+    --primary-gradient: linear-gradient(135deg, #ff00cc 0%, #9900ff 100%);
+    --text-white: #ffffff;
+    --text-gray: #b3b3b3;
+    --pink: #ff00cc;
+    --purple: #9900ff;
+    --font-main: 'Outfit', sans-serif;
+}
+
+body {
+    font-family: var(--font-main);
+    background: radial-gradient(circle at 50% 0%, #330033 0%, var(--bg-dark) 70%);
+    background-attachment: fixed;
+    /* Ensures gradient stays in place on scroll */
+    color: var(--text-white);
+    overflow-x: hidden;
+}
+
+/* Gradient Text Utility */
+.text-gradient {
+    background: var(--primary-gradient);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    display: inline-block;
+}
+
+.section-title {
+    font-size: 36px;
+    line-height: 1.2;
+}
+
+.ls-1 {
+    letter-spacing: 1px;
+}
+
+.ls-2 {
+    letter-spacing: 2px;
+}
+
+/* Menu Toggle */
+.menu-toggle {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    width: 24px;
+}
+
+.menu-toggle span {
+    display: block;
+    width: 100%;
+    height: 2px;
+    background-color: var(--pink);
+    border-radius: 2px;
+}
+
+/* Hero Section */
+.hero {
+    padding-top: 100px;
+    background: radial-gradient(circle at top center, rgba(153, 0, 255, 0.15), transparent 60%);
+}
+
+.hero-title {
+    font-size: 48px;
+    letter-spacing: -1px;
+}
+
+@media (min-width: 992px) {
+    .hero-title {
+        font-size: 80px;
+    }
+
+    .hero-phone-img {
+        max-width: 450px;
+    }
+}
+
+/* Store Buttons */
+.store-btn {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background: #000;
+    border: 1px solid #333;
+    border-radius: 8px;
+    padding: 8px 16px;
+    color: #fff;
+    font-size: 10px;
+    text-align: left;
+    transition: transform 0.2s;
+}
+
+.store-btn:hover {
+    transform: translateY(-2px);
+    border-color: var(--pink);
+    color: #fff;
+}
+
+.store-btn strong {
+    display: block;
+    font-size: 14px;
+}
+
+/* Hero Phone Animation */
+.hero-phone-img {
+    max-width: 300px;
+    filter: drop-shadow(0 20px 40px rgba(153, 0, 255, 0.4));
+    animation: float 6s ease-in-out infinite;
+}
+
+@keyframes float {
+    0% {
+        transform: translateY(0px);
+    }
+
+    50% {
+        transform: translateY(-20px);
+    }
+
+    100% {
+        transform: translateY(0px);
+    }
+}
+
+/* Features */
+.feature-card {
+    background: #0f0f0f;
+    transition: transform 0.3s;
+}
+
+.feature-card:hover {
+    transform: translateY(-5px);
+    background: #141414;
+}
+
+.feature-icon {
+    display: inline-flex;
+    padding: 12px;
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 12px;
+}
+
+/* Phone Mockups (CSS Only) */
+.phone-mockup {
+    width: 260px;
+    height: 520px;
+    background: #000;
+    border: 8px solid #333;
+    border-radius: 40px;
+    position: relative;
+    box-shadow: 0 20px 50px rgba(153, 0, 255, 0.1);
+    overflow: hidden;
+}
+
+.phone-mockup.small {
+    width: 180px;
+    height: 360px;
+    border-width: 6px;
+    border-radius: 30px;
+}
+
+.skew-left {
+    transform: rotate(-5deg);
+}
+
+.skew-right {
+    transform: rotate(5deg);
+}
+
+/* Phone Screens Styles from previous step */
+.phone-screen {
+    width: 100%;
+    height: 100%;
+    background: #1a1a1a;
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+}
+
+.privacy-screen {
+    background: linear-gradient(135deg, #111 0%, #222 100%);
+    justify-content: center;
+    align-items: center;
+}
+
+.privacy-screen::after {
+    content: "🔒";
+    font-size: 60px;
+    filter: drop-shadow(0 0 10px var(--pink));
+}
+
+.map-screen {
+    background: #050510;
+    position: relative;
+}
+
+.map-screen::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-image: radial-gradient(#333 1px, transparent 1px);
+    background-size: 20px 20px;
+}
+
+.map-screen::after {
+    content: "";
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 100px;
+    height: 100px;
+    transform: translate(-50%, -50%);
+    border: 2px solid var(--purple);
+    border-radius: 50%;
+    box-shadow: 0 0 20px var(--purple);
+}
+
+.profile-screen {
+    background: #222;
+}
+
+.profile-screen::before {
+    content: "";
+    width: 100%;
+    height: 70%;
+    background: linear-gradient(to bottom, #444, #333);
+    display: block;
+}
+
+.profile-screen::after {
+    content: "♥";
+    position: absolute;
+    bottom: 20px;
+    right: 20px;
+    font-size: 30px;
+    color: var(--pink);
+    background: #fff;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.chat-screen {
+    background: #111;
+    padding: 20px;
+    gap: 15px;
+    justify-content: flex-end;
+}
+
+.chat-screen::before,
+.chat-screen::after {
+    content: "";
+    display: block;
+    height: 20px;
+    /* Placeholder bubbles */
+    border-radius: 10px;
+    margin-bottom: 5px;
+}
+
+.chat-screen::before {
+    background: #333;
+    width: 70%;
+    align-self: flex-start;
+}
+
+.chat-screen::after {
+    background: var(--purple);
+    width: 60%;
+    align-self: flex-end;
+}
+
+
+/* Phone Group Intersection */
+.phones-group {
+    position: relative;
+    width: 250px;
+    height: 380px;
+    margin: 0 auto;
+}
+
+.phones-group .phone-mockup {
+    position: absolute;
+    top: 0;
+    left: 10px;
+    z-index: 2;
+}
+
+.phones-group .phone-mockup.secondary {
+    top: 40px;
+    left: 80px;
+    z-index: 1;
+    opacity: 0.8;
+    transform: scale(0.9);
+}
+
+@media (min-width: 992px) {
+    .phones-group {
+        margin: 0;
+        width: 320px;
+        height: 480px;
+    }
+
+    .phone-mockup.small {
+        width: 220px;
+        height: 440px;
+    }
+}
+
+
+
+/* Social Links Hover */
+.social-links a:hover {
+    background-color: var(--pink) !important;
+}
+
+/* =========================================
+   FAQ Page Styles
+   ========================================= */
+
+/* FAQ Hero Tweaks */
+.faq-hero {
+    /* Ensure the hero section stands out if needed */
+    position: relative;
+    z-index: 10;
+}
+
+/* FAQ Icon Animation */
+.faq-icon-wrapper svg {
+    filter: drop-shadow(0 10px 20px rgba(255, 0, 204, 0.3));
+    animation: float 6s ease-in-out infinite;
+}
+
+/* Accordion Customization */
+.accordion-item {
+    background-color: rgba(255, 255, 255, 0.05);
+    /* Transparent/Dark bg */
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 12px !important;
+    /* Force rounded corners */
+    margin-bottom: 24px;
+    /* Spacing between items */
+    overflow: hidden;
+    transition: background-color 0.3s ease;
+}
+
+.accordion-item:hover {
+    background-color: rgba(255, 255, 255, 0.08);
+}
+
+.accordion-button {
+    background-color: transparent;
+    color: var(--text-white);
+    font-weight: 600;
+    box-shadow: none !important;
+    /* Remove blue highlight */
+    padding: 24px 24px;
+    font-size: 1.1rem;
+}
+
+.accordion-button:not(.collapsed) {
+    background-color: transparent;
+    color: var(--text-white);
+}
+
+/* Custom chevron icon */
+.accordion-button::after {
+    filter: invert(1);
+    /* Make default chevron white */
+    transform: scale(0.8);
+    transition: transform 0.3s ease;
+}
+
+.accordion-button:not(.collapsed)::after {
+    transform: rotate(-180deg) scale(0.8);
+}
+
+.accordion-body {
+    background-color: transparent;
+    color: var(--text-gray);
+    padding: 0 24px 24px 24px;
+    font-size: 0.95rem;
+    line-height: 1.6;
+    border-top: 1px solid rgba(255, 255, 255, 0.05);
+    /* Subtle separator */
+}
+
+/* Remove default focus borders */
+.accordion-button:focus {
+    border-color: rgba(255, 255, 255, 0.1);
+    box-shadow: none;
+}
+
+/* =========================================
+   Contact Page Styles
+   ========================================= */
+
+/* Mission Cards */
+.mission-card {
+    background: #0f0f0f;
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    transition: transform 0.3s ease;
+}
+
+.mission-card:hover {
+    transform: translateY(-5px);
+    background: #141414;
+}
+
+
+
+.about-card {
+    border: none;
+    transition: transform 0.3s ease;
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.about-card:hover {
+    transform: translateY(-5px);
+    background: rgba(255, 255, 255, 0.15);
+}
+
+/* About Cards Gradients */
+/* Placed after .about-card to override default transparent bg when applied */
+.bg-pink-gradient {
+    background: linear-gradient(135deg, #ff007f 0%, #ff00cc 100%);
+}
+
+.bg-purple-gradient {
+    background: linear-gradient(135deg, #bd00ff 0%, #9900ff 100%);
+}
+
+/* Press Logos Container */
+.press-logos-container {
+    background: #000;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+/* Contact Form Section */
+.bg-dark-card {
+    background: #0f0f0f;
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    /* Consistent border */
+}
+
+.form-control,
+.form-control:focus {
+    background-color: rgba(255, 255, 255, 0.05);
+    /* Transparent input bg */
+    border-color: rgba(255, 255, 255, 0.1);
+    color: var(--text-white);
+    box-shadow: none;
+}
+
+.form-control::placeholder {
+    color: rgba(255, 255, 255, 0.3);
+}
+
+.form-check-input:checked {
+    background-color: var(--pink);
+    border-color: var(--pink);
+}
+
+/* Contact Page Form Image */
+.phones-display img {
+    filter: drop-shadow(0 20px 40px rgba(0, 0, 0, 0.5));
+}
+
+/* Generic Image Placeholder */
+.image-placeholder {
+    width: 100%;
+    max-width: 300px;
+    height: 400px;
+    background-color: rgba(255, 255, 255, 0.05);
+    border: 2px dashed rgba(255, 255, 255, 0.2);
+    border-radius: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: rgba(255, 255, 255, 0.3);
+    font-weight: 500;
+    margin: 0 auto;
+}
